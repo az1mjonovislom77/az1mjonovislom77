@@ -17,7 +17,6 @@ Building reliable backend systems, scalable APIs, and automation platforms for r
 
 - 💼 Python Backend Engineer with **1.5+ year** of hands-on experience building production-ready systems  
 - 🛠 Worked on **6 + real-world backend projects** including CRM systems, REST APIs, and internal automation tools  
-- 🔭 Currently working at ATS
 - ⚙️ Building scalable backend architecture, APIs, and business logic  
 - ⚡ Strong in **Django**, **FastAPI**, **PostgreSQL**, **Redis**, and **Celery**  
 - 🧠 Focused on backend performance, clean architecture, and production reliability  
